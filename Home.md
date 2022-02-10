@@ -9,3 +9,4 @@ Welcome to the GeoQR wiki!
 | Julian Koroluk  | jwkorolu  |
 | Yijing Qu | qu8  |
 | [Md Akif] Chowdhury | mdakif |
+| Leo Chang | chewei  |
