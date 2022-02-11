@@ -21,3 +21,9 @@ Welcome to the GeoQR wiki!
   - [UI Mockups + Storyboard](https://github.com/CMPUT301W22T08/GeoQR/tree/main/doc/UI%20Design)
   - [UI Design (Final)](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/UI%20Design/UI.pdf)
   - [Object-Oriented Analysis (Initial CRC cards)](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/CRC%20Cards/2022-02-11.pdf)
+
+## Meeting Minutes
+- Weekly TA Meetings
+
+- Impromptu Group meetings
+  - [Collection of impromptu meetings](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/minutes.txt)
