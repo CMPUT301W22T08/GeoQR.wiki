@@ -18,8 +18,7 @@ Welcome to the GeoQR wiki!
   - [Team](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/team.txt)
 - Project Part 2
   - [Product Backlog](https://github.com/CMPUT301W22T08/GeoQR/projects/1)
-  - [UI Mockups + Storyboard](https://github.com/CMPUT301W22T08/GeoQR/tree/main/doc/UI%20Design)
-  - [UI Design (Final)](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/UI%20Design/UI.pdf)
+  - [Storyboard](https://github.com/CMPUT301W22T08/GeoQR/wiki/Storyboard)
   - [Object-Oriented Analysis (Initial CRC cards)](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/CRC%20Cards/2022-02-11.pdf)
 
 ## Meeting Minutes
