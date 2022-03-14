@@ -4,4 +4,4 @@
 - The starting activity is "Main", unless the user is starting the app for the first time, then it will be "Login". Every activity is accessible from "Main" activity, except "Admin" & "Login". The "Admin" activity can only be accessed from "Login" as described below.
 
 ## Storyboard
-![](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/UI%20Design/UI%20Final.png)
+![](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/UI%20Design/UI%20Final2.png)
