@@ -20,6 +20,7 @@ Welcome to the GeoQR wiki!
   - [Product Backlog](https://github.com/CMPUT301W22T08/GeoQR/projects/1)
   - [Storyboard](https://github.com/CMPUT301W22T08/GeoQR/wiki/Storyboard)
   - [Object-Oriented Analysis (Initial CRC cards)](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/CRC%20Cards/CMPUT301T08%20CRC%20Cards.pdf)
+- Project Part 3
 
 ## Meeting Minutes
 - Weekly TA Meetings
