@@ -1,4 +1,4 @@
-# Project Part 2 Storyboard
+# Project Part 3 Storyboard
 - We discussed the UI in weekly meetings and the UI went through multiple iterations, before it was finally designed using Figma.
 - Currently the UI shows the key activities, excluding some minor ones. The design has associated comments to elicit the transition between activities.
 - The starting activity is "Main", unless the user is starting the app for the first time, then it will be "Login". Every activity is accessible from "Main" activity, except "Admin" & "Login". The "Admin" activity can only be accessed from "Login" as described below.
