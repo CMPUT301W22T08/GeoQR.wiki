@@ -1,11 +1,2 @@
-# Profile Page
-![](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/UML%20class%20diagrams/UMLProfilePage.png)
-
-# Admin Page
-![](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/UML%20class%20diagrams/UMLAdmin.png)
-
-# Add QR
-![](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/UML%20class%20diagrams/UMLaddQR.png)
-
-# Scan QR
-![](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/UML%20class%20diagrams/UMLScanQR.png)
+# Whole UML diagram
+![](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/UML%20class%20diagrams/301%20Project%20UML.png)
