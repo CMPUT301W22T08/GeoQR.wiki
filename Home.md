@@ -26,7 +26,7 @@ Welcome to the GeoQR wiki!
   - [UML Diagrams](https://github.com/CMPUT301W22T08/GeoQR/wiki/UML-Diagrams)
 - Project Part 4
   - [Product Backlog](https://github.com/CMPUT301W22T08/GeoQR/projects/1)
-  - [Storyboard](https://github.com/CMPUT301W22T08/GeoQR/wiki/Project-Part-4-Storyboard)
+  - [Storyboard](https://github.com/CMPUT301W22T08/GeoQR/wiki/Storyboard)
   - [UML Diagrams](https://github.com/CMPUT301W22T08/GeoQR/wiki/UML-Diagrams)
 
 ## Meeting Minutes
