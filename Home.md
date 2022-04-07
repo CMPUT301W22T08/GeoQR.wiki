@@ -22,7 +22,7 @@ Welcome to the GeoQR wiki!
   - [Object-Oriented Analysis (Initial CRC cards)](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/CRC%20Cards/CMPUT301T08%20CRC%20Cards.pdf)
 - Project Part 3
   - [Product Backlog](https://github.com/CMPUT301W22T08/GeoQR/projects/1)
-  - [Storyboard](https://github.com/CMPUT301W22T08/GeoQR/wiki/Storyboard)
+  - [Storyboard](https://github.com/CMPUT301W22T08/GeoQR/blob/main/doc/UI%20Design/UI%20drafts/UI%20Final.png)
   - [UML Diagrams](https://github.com/CMPUT301W22T08/GeoQR/wiki/UML-Diagrams)
 - Project Part 4
   - [Product Backlog](https://github.com/CMPUT301W22T08/GeoQR/projects/1)
